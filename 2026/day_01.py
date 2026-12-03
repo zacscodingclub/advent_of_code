@@ -10,7 +10,7 @@ def top_ids(ids, k=3):
     return Counter(ids).most_common(k)
 
 def main():
-    with open("day_01.input") as f:
+    with open('day_01.input') as f:
         ids = f.read().split()
 
     top_product = 1
