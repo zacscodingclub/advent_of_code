@@ -1,3 +1,4 @@
 *.input
 */.venv/
 */.advent/
+__pycache__/
